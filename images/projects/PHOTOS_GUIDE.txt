@@ -1,0 +1,32 @@
+=====================================================
+  ATC CONSTRUCTION — PROJECT PHOTOS NAMING GUIDE
+=====================================================
+
+Apni WhatsApp/Gallery se photos yahan copy karein.
+File names exactly yese rakhein:
+
+FLOOR TILES:
+  floor-1.jpg   → Pehli floor tiles ki photo
+  floor-2.jpg   → Doosri floor tiles ki photo
+
+BATHROOM:
+  bathroom-1.jpg → Pehle bathroom ki photo
+  bathroom-2.jpg → Doosre bathroom ki photo
+
+KITCHEN:
+  kitchen-1.jpg  → Kitchen tiles ki photo
+
+MARBLE / GRANITE:
+  marble-1.jpg   → Marble floor ki photo
+  granite-1.jpg  → Granite kitchen/counter ki photo
+
+COMMERCIAL:
+  commercial-1.jpg → Showroom/office ki photo
+  commercial-2.jpg → Doosra commercial project
+
+TIP: Photos agar badi hain toh compress karein:
+- Website: https://squoosh.app (free online tool)
+- Target size: 800x600 pixels, ~100-200KB per image
+
+Agar file naam same ho — photo automatically website pe show hogi!
+=====================================================
